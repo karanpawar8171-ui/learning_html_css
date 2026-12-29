@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>text_format</title>
+    <style>
+        .t_transform_uppercase{
+            text-transform: uppercase;
+        }
+        .t_transform_lowercase{
+            text-transform: lowercase;
+        }
+        .t_transform_capitilize{
+            text-transform: capitalize;
+        }
+        .t_decor_over{
+            text-decoration:overline;
+        }
+        .t_decor_under{
+            text-decoration:underline;
+        }
+        .t_decor_linethrough{
+            text-decoration:line-through underline overline;
+        }
+        .t_center{
+            text-align: center;
+        }
+        .t_indent{
+            text-indent: 50px;
+        }
+        .t_letter_space{
+            letter-spacing: 3px;
+        }
+        .t_word_space{
+            word-spacing: 5px;
+        }
+        .t_line_hight{
+            line-height: 50px;
+        }
+        .t_shadow1{
+            color:blueviolet;
+            text-shadow: 1px 1px 10px red;
+            font-size: 60px;
+        }
+        .t_shadow2{
+            color:yellow;
+            text-shadow:8px 5px 90px black;
+            font-size: 40px;
+        }
+        .d_shadow{
+            width: 200px;
+            filter: drop-shadow(7 17 12 black);
+        }
+        .b_shadow{
+            width:200px;
+            filter:drop-shadow(9 19 33 red);
+        }
+
+
+    </style>
+</head>
+<body>
+    <img src="images/lily.jpg" class="d_shadow"/>
+    <img src="images/spider.jpg" class="b_shadow"/>
+
+    <hr>
+    <h1 class="t_shadow1 t_center">karan</h1>
+    <h1 class="t_shadow2 t_center">pawar</h1>
+    <hr>
+     <p class="t_line_hight t_word_space t_letter_space">
+        Pineapple belongs on pizza—as long as you treat it like a real ingredient instead of dumping wet chunks onto a flimsy crust. You can read the case for experimenting with toppings on
+    </p>
+    <p class="t_indent">
+        Pineapple belongs on pizza—as long as you treat it like a real ingredient instead of dumping wet chunks onto a flimsy crust. You can read the case for experimenting with toppings on
+    </p>
+    <h1 class="t_decor_linethrough t_decor_over t_decor_under">karan</h1>
+    <hr>
+    <h1 class="t_decor_over t_center">karan pawar</h1>
+    <h1 class="t_decor_under">karan pawar</h1>
+    <h1 class="t_decor_linethrough">karan pawar</h1>
+    <hr>
+
+    <h1 class="t_transform_uppercase">welcome To text transform</h1>
+    <h1 class="t_transform_lowercase">welcome To text transform</h1>
+    <h1 class="t_transform_capitilize">welcome To text transform</h1>
+
+    
+</body>
+</html>
