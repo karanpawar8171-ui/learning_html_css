@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>shadow</title>
+    <style>
+        .t_shadow1{
+            color:blueviolet;
+            text-shadow: 1px 1px 10px red;
+            font-size: 60px;
+        }
+        .t_shadow2{
+            color:gray;
+            text-shadow:8px 5px 8px green;
+            font-size: 40px;
+        }
+        .d_shadow{
+            width: 200px;
+            filter: drop-shadow(7 17 12 orange);
+        }
+        .b_shadow{
+            width:200px;
+            filter:drop-shadow(9 19 33 red);
+        }
+        .t_center{
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+     <img src="images/lily.jpg" class="d_shadow"/>
+    <img src="images/spider.jpg" class="b_shadow"/>
+
+    <hr>
+    <h1 class="t_shadow1 t_center">karan</h1>
+    <h1 class="t_shadow2 t_center">pawar</h1>
+
+    
+</body>
+</html>
