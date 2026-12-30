@@ -1,4 +1,97 @@
-h3{
+ h3{
     color: aqua;
     background-color:black ;
+}
+/* shadow html css */
+ .t_shadow1{
+            color:blueviolet;
+            text-shadow: 1px 1px 10px red;
+            font-size: 60px;
+        }
+        .t_shadow2{
+            color:gray;
+            text-shadow:8px 5px 8px green;
+            font-size: 40px;
+        }
+        .d_shadow{
+            width: 200px;
+            filter: drop-shadow(7 17 12 orange);
+        }
+        .b_shadow{
+            width:200px;
+            filter:drop-shadow(9 19 33 red);
+        }
+        .t_center{
+            text-align: center;
+        }
+
+/* font_format */
+.f_family1{
+    font-family: 'Courier New', Courier, monospace;
+    line-height:26px;
+}
+.f_family2{
+    font-family:monospace;
+}
+
+.f_weight{
+    font-weight: 900;
+    font-style: italic;
+    font-size: 26px;
+}
+
+/* border properties */
+/* solid,dotted,dashed,double,inset,outset */
+.b_prop1{
+    width: 200px;
+    border:10px dashed yellow;
+/* here in border first for size, second for style third for colour */
+}
+.b_prop2{
+    width: 200px;
+    border:10px dashed red;
+    /* border-radius: 20px; */
+    /* border-top-left-radius:20px ; */
+    /* border-top-right-radius: 20px; */
+    /* border-bottom-left-radius: 20px; */
+    border-bottom-right-radius: 20px;
+}
+
+.b_prop3{
+    width: 400px;
+    border:10px dashed green;
+     border-radius: 20px 100px 20px 100px ;/*herer it takes value from top left,right to bottom right,left  clockwise*/
+} 
+
+/* box model */
+.box_model{
+    font-style: italic;
+    border: 6px solid yellowgreen;
+     padding: 40px 80px 40px 80px;  /*its same use as border radius */
+}
+
+.box_model2{
+    font-style: italic;
+    border: 6px solid yellowgreen;
+     margin: 40px 80px 40px 80px;  /*its same use as border radius */
+}
+
+/* background  */
+.linear{
+    height: 400px;
+    /* background-color: coral; */
+    background: linear-gradient(red,white,blueviolet,green,gray);
+}
+
+.radial{
+    border-radius: 50%;
+    height: 500px;
+    width: 500px;
+     background: radial-gradient(orange,black,yellow);
+
+}
+
+.conic{
+    height:500px;
+    background:conic-gradient(blueviolet,pink,gold)
 }
