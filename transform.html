@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>transform</title>
+    <style>
+        .container{
+            display:flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin: 10px;
+        }
+        .tbox{
+            background-color: darkgoldenrod;
+            border: 4px solid rebeccapurple;
+            border-radius: 40px;
+            justify-content: center;
+            align-items: center;
+            display: flex;
+            height: 150px;
+            width:150px;
+            margin: 30px;
+            color: whitesmoke;
+
+        }
+        .tbox1:hover{
+            transition: translate(500px,125px);
+
+        }
+        .tbox4:hover{
+            transform: rotate(360deg);
+
+        }
+        .tbox6:hover{
+            transform: scale(1.5);
+        }
+    </style>
+</head>
+<body>
+    <!-- div.cntainer>div.tbox*6 -->
+         <div class="container">
+            <div class="tbox tbox1">translate</div>
+            <div class="tbox tbox2">translatex</div>
+            <div class="tbox tbox3">translatey</div>
+            <div class="tbox tbox4">rotate</div>
+            <div class="tbox tbox5">skew</div>
+            <div class="tbox tbox6">scale</div>
+         </div>
+
+</body>
+</html>

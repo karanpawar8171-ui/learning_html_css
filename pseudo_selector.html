@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pseudo selector</title>
+    <!-- <link rel="stylesheet" href="css/style.css"> -->
+    <style>
+        h1:hover{
+            background-color: bisque;
+            color: green;
+        }
+        .c:hover{
+            color: aqua;
+            background-color: blueviolet;
+            font-size: 30px;
+        }
+        h1{
+            background-color: gold;
+        }
+        h3:hover{
+            color: red;
+            background-color: aquamarine;
+            cursor:pointer;
+        }
+        input:focus{
+            border: 4px solid teal;
+            background-color: black;
+            color: aliceblue;
+        }
+        a:visited{
+            color:green
+        }
+
+        ul{
+            width:200px;
+            padding: 20px;
+            list-style-type: none;/*circle,square*/
+            font-weight: 500;
+        }
+        li{
+            padding: 20px;
+            border: 10px solid red;
+            margin-bottom: 25px;
+            border-radius: 30px;
+            background-color: aqua;
+        }
+        li:nth-child(odd){
+            background-color: blueviolet;
+        }
+
+        p::first-line{
+            color: blueviolet;
+        }
+
+        p::first-letter{
+            color: red;
+        }
+
+        ::selection{
+            color: red;
+            background-color: black;
+
+        }
+    </style>
+</head>
+<body>
+    <a href="https://www.google.com/">click me</a>
+    <a href="https://github.com/">click me</a>
+    <h1 class="c">hover effect</h1>
+    <h1>happy new year</h1>
+    <h3>alssactive curser effect</h3>
+    <hr>
+    <p>Cut the endless feeds without cutting off your life: spend 15 minutes tonight locking down notifications and social apps, keep calls, maps, and</p>
+    <hr>
+<!-- ul>li.5{items $} -->
+    <ul>
+        <li>items 1</li>
+        <li>items 2</li>
+        <li>items 3</li>
+        <li>items 4</li>
+        <li>items 5</li>
+    </ul>
+   
+   
+</html>
