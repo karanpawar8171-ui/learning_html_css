@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>simple animation</title>
+    <!-- <link rel="stylesheet" href="css/style.css"> -->
+      <style>
+        div{
+            width: 150px; 
+            height: 150px;
+            background-color: aquamarine;
+            position: relative;
+            animation: movingbox;
+            animation-duration: 10s;
+            animation-delay: 3s;
+            animation-iteration-count: 5;
+            animation-direction: reverse;
+            border-radius: 20px;
+        }
+
+        @keyframes movingbox{
+            0%{
+                background-color: blanchedalmond;
+                left: 0px;
+                top: 0px;
+            }
+            25%{
+                background-color: blueviolet;
+                left: 200px;
+                top:0px;
+            }
+            50%{
+                background-color: goldenrod;
+                left: 200px;
+                top:290px;
+            }
+            75%{
+                background-color: blueviolet;
+                left: 0px;
+                top:200px;
+            }
+            100%{
+                background-color: blanchedalmond;
+                left: 0px;
+                top: 0px;
+            }
+        }
+      </style>
+</head>
+<body>
+    <div>
+
+    </div>
+</body>
+</html>
